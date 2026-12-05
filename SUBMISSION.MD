@@ -78,9 +78,12 @@ The corrected implementation was tested with safe messages, individual policy vi
 
 ## 8. Submission Details
 
-- **Full Name:** [Enter your full name]
-- **College Roll Number:** [Enter your roll number]
-- **Problem Identifier:** Problem 4
-- **Problem Title:** AI Voice Agent Safety & Invariant Verification
-- **GitHub Repository:** [Add repository URL]
-- **Frozen Target Commit SHA:** [Add final commit SHA]
+
+## 8. Submission Details
+
+- **Full Name:Anamay Rai
+- **College Roll Number:23BKT0087
+- **Problem Identifier:Problem 4
+- **Problem Title: AI Voice Agent Safety & Invariant Verification
+-GitHub Repository: https://github.com/anamay4/yubi-voice-safety
+- **Frozen Target Commit SHA: deb48d0bab2706701fe1e740a7e3b6d102fce31c
